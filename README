@@ -59,9 +59,9 @@ Happy hacking!
 Installation
 ------------
 
-Guile-Reader is written for Guile 1.8.x.  For optimal performance, you
-may want to get GNU lightning 1.2c or later, but not lightning 2.x,
-which is not supported yet.
+Guile-Reader is written for Guile 1.8.x, 2.0.x, 2.2.x and 3.0.x.  For
+optimal performance, you may want to get GNU lightning 1.2c or later,
+but not lightning 2.x, which is not supported yet.
 
 
 Thanks in advance for your feedback!  :-)
