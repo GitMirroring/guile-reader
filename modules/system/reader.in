@@ -58,7 +58,7 @@
 
 (define %libguile-reader
   (string-append (or (getenv "GUILE_READER_LIBDIR")
-                     "@libdir@")
+                     "@guileextensiondir@")
                  "/libguile-reader"))
 
 (load-extension %libguile-reader "scm_reader_init_bindings")

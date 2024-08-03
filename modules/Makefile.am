@@ -13,7 +13,8 @@ nobase_nodist_guilemodule_DATA =		\
 
 .in.scm:
 	$(AM_V_GEN)$(MKDIR_P) `dirname "$@"` ;				\
-	$(SED) -e 's|[@]libdir[@]|$(libdir)|g' < "$<" > "$@.tmp" ;	\
+	$(SED) -e 's|[@]guileextensiondir[@]|$(guileextensiondir)|g'		\
+		< "$<" > "$@.tmp" ;					\
 	mv "$@.tmp" "$@"
 
 if HAVE_GUILE2
