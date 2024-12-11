@@ -326,7 +326,8 @@ scm_i_read_array (SCM port, int c)
    */
   tag_len = 0;
  continue_reading_tag:
-  while (c != EOF && c != '(' && c != '@' && c != ':' && tag_len < 80)
+  while (c != EOF && c != '(' && c != '@' && c != ':'
+	 && tag_len < (sizeof tag - 1))
     {
       tag[tag_len++] = c;
       c = scm_getc (port);
