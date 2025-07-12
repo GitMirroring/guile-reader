@@ -113,7 +113,6 @@ AC_PATH_PROGS([guile_snarf],
 if test "x$guile_snarf" = "xnot-found"; then
    AC_MSG_ERROR([`guile-snarf' not found.  Please install Guile 1.8.x or later.])
 fi
-AC_PATH_PROGS([GUILD], [guild guile-tools])
 GUILE_SITE_DIR
 
 clean_LIBS="$LIBS"
