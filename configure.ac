@@ -107,7 +107,9 @@ fi
 GUILE_PKG([3.0 2.2 2.0 1.8])
 GUILE_PROGS
 GUILE_FLAGS
-AC_PATH_PROG([guile_snarf], [guile-snarf], [not-found])
+AC_PATH_PROGS([guile_snarf],
+  [guile-snarf-$GUILE_EFFECTIVE_VERSION guile-snarf$GUILE_EFFECTIVE_VERSION guile-snarf],
+  [not-found])
 if test "x$guile_snarf" = "xnot-found"; then
    AC_MSG_ERROR([`guile-snarf' not found.  Please install Guile 1.8.x or later.])
 fi
