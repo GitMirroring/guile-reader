@@ -28,7 +28,7 @@ snarfcppopts = $(DEFS) $(INCLUDES) $(CPPFLAGS) $(AM_CPPFLAGS) \
 
 
 .c.x:
-	$(AM_V_GEN)$(guile_snarf) -o $@ $< $(snarfcppopts)
+	$(AM_V_GEN)CPP="$(CPP)" $(guile_snarf) -o "$@" "$<" $(snarfcppopts)
 
 
 # Token reader lookup.
