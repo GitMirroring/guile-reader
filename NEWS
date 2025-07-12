@@ -1,3 +1,14 @@
+New in Guile-Reader 0.6.4
+
+  * In 'compile-module-read-options!', prepend hash extensions instead
+    of appending them.
+
+  * Install libguile-reader.la to the Guile extension directory.
+
+  * Add missing #include.
+
+  * Detect 'guile-snarf' even when it's called 'guile-snarf-3.0' or similar.
+
 New in Guile-Reader 0.6.3
 
   * Allow compilation with Guile 3.0.
